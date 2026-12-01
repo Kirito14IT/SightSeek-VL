@@ -1,9 +1,8 @@
 <div align="center">
 
-  <img src="./images/logo.png" alt="OpenSearch-VL" width="35%">
-  <h1 style="margin: -18px 0 0; font-size: 1.8em;">
-    An Open Recipe for Frontier Multimodal Search Agents
-  </h1>
+  <h1>OpenSearch2.0-VL</h1>
+  <p><strong>An Open Recipe for Frontier Multimodal Search Agents</strong></p>
+  <p>Based on <a href="https://github.com/shawn0728/OpenSearch-VL">OpenSearch-VL</a>.</p>
 
   <p><b>Cold-Start Agentic SFT &nbsp;·&nbsp; Multi-Turn Fatal-Aware GRPO &nbsp;·&nbsp; Visual Tool Use</b></p>
   
