@@ -142,7 +142,6 @@ See the [SightSeek-VL inference directory](opensearch_vl/) for rollout and evalu
 | Python      | 3.10+                                                         |
 | CUDA        | 12.1+ (12.4 recommended)                                      |
 | PyTorch     | ≥ 2.4 with CUDA support                                       |
-| GPU         | ≥ 1× H100 / H800 / A100-80GB for 8B inference |
 | NCCL / RDMA | InfiniBand / RoCE recommended for multi-node; see `RL/rllm/.env.example` |
 
 The three components share most of their Python dependencies (PyTorch, `transformers`, `transformer_engine`, `flash-attn`, `deepspeed`, `ray`, `qwen-vl-utils`, `sglang`) — we recommend installing each sub-project into its **own virtual environment**.
@@ -309,7 +308,7 @@ Checkpoints go to `checkpoints/${project_name}/${exp_name}/`; trajectories can b
 
 | Variant | Script | Cluster |
 | --- | --- | --- |
-| 8B | [`qwen3-vl-8b-multi-node.sh`](RL/rllm/vision_deepresearch_async_workflow/run/qwen3-vl-8b-multi-node.sh) | 8 × 8 H100 / H800 |
+| 8B | [`qwen3-vl-8b-multi-node.sh`](RL/rllm/vision_deepresearch_async_workflow/run/qwen3-vl-8b-multi-node.sh) | 8 nodes × 8 GPUs |
 
 > Full details, environment variables, and cluster notes: [RL README](RL/README.md).
 
