@@ -1,23 +1,6 @@
-<div align="center">
+# SightSeek-VL
 
-  <h1>OpenSearch2.0-VL</h1>
-  <p><strong>An Open Recipe for Frontier Multimodal Search Agents</strong></p>
-  <p>Based on <a href="https://github.com/shawn0728/OpenSearch-VL">OpenSearch-VL</a>.</p>
-
-  <p><b>Cold-Start Agentic SFT &nbsp;·&nbsp; Multi-Turn Fatal-Aware GRPO &nbsp;·&nbsp; Visual Tool Use</b></p>
-  
-  [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2605.05185)
-  [![alphaXiv](https://img.shields.io/badge/discussion-A42C25?style=for-the-badge&logo=arxiv&logoColor=white&color=blue)](https://www.alphaxiv.org/abs/2605.05185)
-  [![Github](https://img.shields.io/badge/OpenSearch_VL-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shawn0728/OpenSearch-VL)
-  [![Hugging Face Collection](https://img.shields.io/badge/OpenSearch_VL_Collection-fcd022?style=for-the-badge&logo=huggingface&logoColor=000)](https://huggingface.co/OpenSearch-VL)
-  [![Twitter](https://img.shields.io/badge/Twitter-%23000000.svg?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/i/status/2052822171932897362)
-
-  [![Awesome](https://awesome.re/badge.svg)](https://github.com/shawn0728/OpenSearch-VL)
-  [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-  [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-  ![](https://img.shields.io/github/last-commit/shawn0728/OpenSearch-VL?color=green)
-
-</div>
+Cold-Start Agentic SFT · Multi-Turn Fatal-Aware GRPO · Visual Tool Use
 
 ## 📑 Table of Contents
 
@@ -35,6 +18,7 @@
 - [🙌 Acknowledgements](#-acknowledgements)
 - [📮 Contact](#-contact)
 - [📄 Citation](#-citation)
+- [Sources and License](#sources-and-license)
 
 ---
 
@@ -485,18 +469,16 @@ This repository bundles and builds on several outstanding open-source projects; 
 - [**Qwen-VL**](https://github.com/QwenLM/Qwen3-VL) — base VLM checkpoints.
 - We also thank the authors of [Search-R1](https://github.com/PeterGriffinJin/Search-R1) and [Vision-DeepResearch](https://github.com/Alibaba-NLP/Vision-DeepResearch) whose ideas inspired our multi-turn search-augmented RL formulation.
 
-Project-specific additions are released under the root [`LICENSE`](LICENSE) (Apache 2.0).
-
 ---
 
 ## 📮 Contact
 
-For questions, feedback, or collaboration opportunities, feel free to reach out: csfufu0728@gmail.com
+The upstream OpenSearch-VL contact is csfufu0728@gmail.com.
 
 
 ## 📄 Citation
 
-If you find our works useful for your research, please consider citing:
+To cite the upstream OpenSearch-VL paper, use the following reference.
 ```
 @article{chen2026opensearch,
   title={OpenSearch-VL: An Open Recipe for Frontier Multimodal Search Agents},
@@ -506,6 +488,9 @@ If you find our works useful for your research, please consider citing:
 }
 ```
 
-## ⭐️ Star HistoryMore actions
+## Sources and License
 
-[![Star History Chart](https://api.star-history.com/svg?repos=shawn0728/OpenSearch-VL&type=Date)](https://star-history.com/#shawn0728/OpenSearch-VL&Date)
+- SightSeek-VL is based on the [OpenSearch-VL repository](https://github.com/shawn0728/OpenSearch-VL), at upstream commit [`1ac26e2`](https://github.com/shawn0728/OpenSearch-VL/commit/1ac26e2c35a3e813e022813c88888db457d88f7d).
+- See the [OpenSearch-VL paper](https://arxiv.org/abs/2605.05185) and the upstream [model checkpoints and datasets](https://huggingface.co/OpenSearch-VL).
+
+Code covered by the root [LICENSE](LICENSE) is licensed under Apache-2.0. Bundled components, models and datasets are subject to their respective licenses and terms.
