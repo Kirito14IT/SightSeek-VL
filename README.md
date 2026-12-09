@@ -94,14 +94,14 @@ Fatal-aware GRPO sustains a **higher number of tool-use turns *and* a higher bat
 The upstream case study asks **“In what year did this bridge open?”** The agent uses visual inspection and retrieval to ground its answer.
 
 <div align="center">
-  <img src="./images/case_study.png" width="88%" alt="Upstream visual search case study">
+  <img src="./images/case_study.png" width="100%" alt="Schematic of the upstream Kessock Bridge search example, from the roadside sign to the verified opening year of 1982">
 </div>
 
 **Tool-use flow.**
 1. **Visual inspection** — The agent identifies the roadside sign as the most useful visual clue.
 2. **Crop** — It zooms into the sign to obtain a cleaner local view.
-3. **Image search** — The cropped region helps identify the structure as the **Kessock Bridge**.
-4. **Text search / verification** — A targeted search verifies the official opening year as **1982**.
+3. **Image search** — The roadside clue guides the search, which matches the full scene to the **Kessock Bridge**.
+4. **Text search / verification** — A targeted search verifies that the bridge officially opened on **6 August 1982**. [Transport Scotland](https://www.transport.gov.scot/news/40-years-of-the-kessock-bridge/)
 
 The agent combines visual inspection, image retrieval, and textual evidence to identify the bridge and verify its opening year.
 
