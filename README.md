@@ -68,7 +68,7 @@ Starting from the English Wikipedia hyperlink graph, we sample multi-hop entity 
 **RL Training Pipeline.**
 Starting from the SFT-initialized checkpoint, we sample a group of multi-turn trajectories against the real environment $\mathcal{E}$. Each trajectory is scored by a composite reward combining final-task accuracy ($r_{\text{acc}}$), process-level search-query quality ($r_{\text{query}}$), and a multiplicative format gate ($r_{\text{fmt}}$). To preserve valid reasoning when a trajectory eventually triggers cascading tool failures, we apply **fatal-aware token masking** to truncate the sequence at the fatal step $f_i$ and **one-sided advantage clamping** ($\hat{A}_i = \max(\widetilde{r}_i, 0)$ for fatal trajectories) during policy optimization, preventing the suppression of viable early reasoning.
 
-![rl_pipeline](./images/rl_pipeline.png)
+![SightSeek-VL fatal-aware GRPO workflow: full rollouts are kept after recovery, while consecutive errors trigger masking from the first error and nonnegative advantage on the retained prefix](./images/sightseek-vl-fatal-aware-grpo.png)
 
 
 
@@ -84,10 +84,6 @@ The upstream paper reports an average score **3.9 points higher** than SenseNova
 
 **Fatal-aware GRPO ablation.**
 In the upstream 8B ablation, the average score rises from 64.6 with SFT to 67.6 with vanilla GRPO. The Vision-DeepResearch hard-masking baseline reaches 67.7, fatal masking reaches 69.1, and adding one-sided advantage clamping reaches **71.8**.
-
-<div align="center">
-  <img src="./images/turn_acc_combined.png" width="65%" alt="turn_acc_combined">
-</div>
 
 Fatal-aware GRPO sustains a **higher number of tool-use turns *and* a higher batch accuracy** than vanilla GRPO and the Hard-Mask baseline — encouraging productive exploration rather than prematurely suppressing difficult rollouts.
 
