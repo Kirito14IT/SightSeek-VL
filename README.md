@@ -2,24 +2,6 @@
 
 Cold-Start Agentic SFT · Multi-Turn Fatal-Aware GRPO · Visual Tool Use
 
-## 📑 Table of Contents
-
-- [📖 Introduction](#-introduction)
-- [🗺️ Overview](#%EF%B8%8F-overview)
-- [🍭 Method Overview](#-method-overview)
-- [📊 Main Results](#-main-results)
-- [🔎 Case Study](#-case-study)
-- [📁 Repository Layout](#-repository-layout)
-- [🛠️ Prerequisites](#%EF%B8%8F-prerequisites)
-- [🏋️ Agentic SFT](#%EF%B8%8F-agentic-sft)
-- [🚀 Agentic RL](#-agentic-rl)
-- [📊 Inference & Evaluation · SightSeek-VL](#-inference--evaluation--sightseek-vl)
-- [🚧 TODO](#-todo)
-- [🙌 Acknowledgements](#-acknowledgements)
-- [Sources and License](#sources-and-license)
-
----
-
 ## 📖 Introduction
 
 **SightSeek-VL** documents an 8B recipe for training multimodal deep-research agents with agentic reinforcement learning. The agent inspects the image, crops or enhances regions of interest, issues web and image searches, and visits the retrieved pages before writing an answer grounded in the gathered evidence.
@@ -373,15 +355,6 @@ Set `--benchmark` to `bc_vl`, `hle`, or `vdr`. For VDR-Bench, pass the Parquet a
 ```bash
 bash run_eval.sh --workers 20
 ```
-
----
-
-## 🚧 TODO
-
-- [x] Upstream [8B checkpoint](https://huggingface.co/OpenSearch-VL/OpenSearch-VL-8B) available.
-- [x] Release **SearchVL-SFT-36k** and **SearchVL-RL-8k** datasets (full bundle + image assets).
-- [ ] Release the **data curation pipeline** (Wikipedia path sampling, fuzzy entity rewriting, source-anchor visual grounding) as a standalone toolkit.
-- [ ] Public **demo** for interactive multi-turn deep-research rollouts.
 
 ---
 
